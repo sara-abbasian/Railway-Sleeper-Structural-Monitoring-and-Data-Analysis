@@ -57,11 +57,4 @@ The project included:
 
 The train velocity was calculated using the known distance between the north and south sensors and the time difference between the detected strain peaks.
 
-```text
-Velocity = Distance / Time Difference
-
-Velocity = 0.8 m / 0.024 s
-Velocity = 33.33 m/s
-Velocity ≈ 120 km/h
-
-<img width="2000" height="1125" alt="DATA presntion_page-0001" src="https://github.com/user-attachments/assets/77afca5d-dce8-4206-a958-3c5a4e09f681" />
+<img width="2000" height="1125" alt="DATA presntion_page-0001" src="https://github.com/user-attachments/assets/ef8e9bcc-3664-4a36-ab44-44dc0994de1f" />
